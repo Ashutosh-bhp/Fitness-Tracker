@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+logs/
+
+# Env/secrets
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Build artifacts (if any appear at repo root)
+target/
+build/
+dist/
+node_modules/
